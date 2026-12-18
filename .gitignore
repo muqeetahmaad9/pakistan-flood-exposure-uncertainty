@@ -1,0 +1,9 @@
+# Word lock files
+~$*
+# third-party downloads (re-download from source, see README)
+data/emsr629/
+data/emsr629_slim/
+data/unosat/
+__pycache__/
+# manuscript drafts stay local
+*.docx
